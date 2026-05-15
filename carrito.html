@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Mila's</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="carrito.html">🛒 Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1 style="text-align:center;">Mi Carrito</h1>
+    
+    <div id="carrito-vacio" style="text-align:center; padding: 40px;">
+        <p>Tu carrito está vacío</p>
+        <a href="index.html" class="boton">Continuar comprando</a>
+    </div>
+
+    <div id="carrito-contenido" style="display:none;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <table style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr style="background-color: #d8aeae;">
+                        <th style="padding: 10px; text-align: left;">Producto</th>
+                        <th style="padding: 10px; text-align: center;">Cantidad</th>
+                        <th style="padding: 10px; text-align: right;">Precio</th>
+                        <th style="padding: 10px; text-align: right;">Total</th>
+                        <th style="padding: 10px;">Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="items-carrito"></tbody>
+            </table>
+
+            <div style="text-align: right; margin-top: 20px; padding: 20px; background-color: #f9f9f9;">
+                <h2>Total: $<span id="total-carrito">0.00</span></h2>
+                <button onclick="limpiarCarrito()" class="boton-eliminar">Limpiar carrito</button>
+                <button onclick="comprar()" class="boton-comprar">Comprar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
